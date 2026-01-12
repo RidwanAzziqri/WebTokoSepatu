@@ -1,0 +1,221 @@
+/* Import Font dengan nuansa elegan dan eksotis */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Marcellus&family=Montserrat:wght@300;400;600&display=swap');
+
+:root {
+    --arabian-gold: #D4AF37;
+    --deep-blue: #0A192F;
+    --sand-light: #F4EBD0;
+    --accent-red: #8B0000;
+    --text-color: #f1f1f1;
+    --font-header: 'Cinzel', serif; /* Font bergaya klasik/magis */
+    --font-body: 'Marcellus', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--deep-blue);
+    color: var(--sand-light);
+    line-height: 1.6;
+}
+
+/* --- Navigation --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background: rgba(10, 25, 47, 0.95);
+    border-bottom: 3px solid var(--arabian-gold);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.logo {
+    font-family: var(--font-header);
+    font-size: 2rem;
+    color: var(--arabian-gold);
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.logo span {
+    color: white;
+    font-weight: 300;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 0 1.2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--sand-light);
+    font-size: 1rem;
+    letter-spacing: 1px;
+    transition: 0.4s;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.nav-links a:hover {
+    color: var(--arabian-gold);
+}
+
+/* Garis bawah dekoratif ala pintu arab */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 0; height: 1px;
+    background: var(--arabian-gold);
+    transition: 0.4s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.cart {
+    border: 1px solid var(--arabian-gold);
+    padding: 5px 15px;
+    border-radius: 20px 0 20px 0; /* Bentuk asimetris unik */
+    color: var(--arabian-gold);
+}
+
+/* --- Hero Section --- */
+.hero {
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* Background dengan pola geometris islami */
+    background: linear-gradient(rgba(10, 25, 47, 0.7), rgba(10, 25, 47, 0.7)), 
+                url('https://www.toptal.com/designers/subtlepatterns/uploads/islamic-art.png');
+    padding: 0 20px;
+    border-bottom: 1px solid var(--arabian-gold);
+}
+
+.hero h1 {
+    font-family: var(--font-header);
+    font-size: 3.5rem;
+    color: var(--arabian-gold);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 1.2rem;
+    color: #ccc;
+    font-style: italic;
+}
+
+.btn-shop {
+    margin-top: 30px;
+    padding: 12px 40px;
+    background: transparent;
+    color: var(--arabian-gold);
+    border: 2px solid var(--arabian-gold);
+    font-family: var(--font-header);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.5s;
+    border-radius: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-shop:hover {
+    background: var(--arabian-gold);
+    color: var(--deep-blue);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+}
+
+/* --- Produk Section --- */
+.section-title {
+    text-align: center;
+    margin: 60px 0;
+    font-family: var(--font-header);
+    color: var(--arabian-gold);
+    font-size: 2.5rem;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 0 5% 80px;
+}
+
+.product-card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 15px 0 15px 0;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.product-card:hover {
+    border-color: var(--arabian-gold);
+    transform: translateY(-10px);
+    background: rgba(212, 175, 55, 0.05);
+}
+
+.product-card img {
+    width: 100%;
+    filter: sepia(30%); /* Memberikan kesan vintage/warm */
+    border-radius: 10px 0 10px 0;
+}
+
+.price {
+    display: block;
+    margin: 15px 0;
+    color: var(--arabian-gold);
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+/* --- Kontak Section --- */
+.container {
+    max-width: 600px;
+    margin: 80px auto;
+}
+
+.contact-form {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 40px;
+    border: 1px solid var(--arabian-gold);
+    border-radius: 20px;
+}
+
+.contact-form input, .contact-form textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--arabian-gold);
+    color: white;
+    margin-bottom: 25px;
+    padding: 10px;
+    width: 100%;
+}
+
+.contact-form input::placeholder {
+    color: #666;
+}
+
+.contact-form input:focus {
+    outline: none;
+    border-bottom-width: 2px;
+}
